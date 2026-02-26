@@ -1,0 +1,35 @@
+# Data — too large for GitHub
+data
+
+# Models — too large for GitHub
+models/
+
+# Python
+__pycache__/
+*.py[cod]
+*.egg-info/
+.eggs/
+dist/
+build/
+
+# Jupyter
+.ipynb_checkpoints/
+*.ipynb_checkpoints
+
+# Environments
+.env
+*.env
+ml_env/
+venv/
+.venv/
+
+# Drain3 state file (gets created automatically)
+drain3_state.bin
+
+# OS
+.DS_Store
+Thumbs.db
+
+# IDE
+.vscode/
+.idea/
